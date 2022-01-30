@@ -16,7 +16,7 @@ Make sure to replace those fields
 - $MUSIC_PATH: The path to your music library in the host
 - $SESSION_SECRET: The secret used to sign the session ID cookie
 
-A complete list of configurable variable is available in the [configuration page of the wiki](configuation)
+A complete list of configurable variable is available in the [configuration page of the wiki](configuration)
 
 Note that "--link" is a depreciated feature of docker. You may want to use [docker networking](https://docs.docker.com/network/).
 
@@ -56,7 +56,7 @@ Make sure to replace those fields
 - $SESSION_SECRET: The secret used to sign the session ID cookie
 - $DB_PATH: The path to where you want to store the database data for persistent storage
 
-A complete list of configurable variable is available in the [configuration page of the wiki](configuation)
+A complete list of configurable variable is available in the [configuration page of the wiki](configuration)
 
 Then run ```docker-compose up```
 
@@ -76,4 +76,4 @@ Then run ```docker-compose up```
     - QUAVER_MUSIC_PATH: The path to your music library (You may also link the path in ```dist/```, in wich case this variable is optional)
     - QUAVER_FPCALC_PATH: The path to chromaprint (Optional if chromaprint is in your ```PATH```)
 
-    A complete list of configurable variable is available in the [configuration page of the wiki](configuation)
+    A complete list of configurable variable is available in the [configuration page of the wiki](configuration)
