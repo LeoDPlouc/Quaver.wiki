@@ -1,4 +1,5 @@
-The API is accessible via /api/
+The API is accessible via /api/.
+[arg] are arguments that must be replaced in the url.
 
 # /user
 
