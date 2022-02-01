@@ -9,3 +9,4 @@ Quaver is an open-source self-hostable music player and music library manager.
 # For Developers
 
 - [API](api)
+- [Objects](objects)
