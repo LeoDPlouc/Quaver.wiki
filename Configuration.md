@@ -10,6 +10,7 @@ Those environment variable can be passed to quaver via the ```-e``` argument usi
 |QUAVER_DB_PASSWORD|The password of the user used by quaver to connect to the database||
 |QUAVER_SESSION_SECRET|The secret used by quaver to sign user's session ID Cookie||
 |QUAVER_PORT|The port used by Quaver|```8080```|
-|QUAVER_MUSIC_PATH|The path of the music library. This path must be accessible by Quaver|```./music```|
+|QUAVER_MUSIC_PATH|The path of the music library. This path must be accessible by Quaver|```/music```|
+|QUAVER_IMAGES_PATH|The path where the cover are stored. This path must be accessible by Quaver|```/images```|
 |QUAVER_FPCALC_PATH|The path to libchromaprint. Required if not in PATH||
 |QUAVER_HEADLESS|True or False. Starts Quaver in headless mode. The frontend won't be accessible||
