@@ -13,4 +13,4 @@ Those environment variable can be passed to quaver via the ```-e``` argument usi
 |QUAVER_MUSIC_PATH|The path of the music library. This path must be accessible by Quaver|```/music```|
 |QUAVER_IMAGES_PATH|The path where the cover are stored. This path must be accessible by Quaver|```/images```|
 |QUAVER_FPCALC_PATH|The path to libchromaprint. Required if not in PATH||
-|QUAVER_HEADLESS|True or False. Starts Quaver in headless mode. The frontend won't be accessible||
+|QUAVER_HEADLESS|True or False. Starts Quaver in headless mode. The frontend won't be accessible|```false```|
