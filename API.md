@@ -47,10 +47,24 @@ Get the list of all songs info
 Return:
 ```json
 {
-  "status": "success/fail"
+  "status": "success DEPRECIATED",
+  "statusCode": 0,
   "data": { "songs" : [ "SONG_OBJECT" ]  }
 }
 ```
+
+Error:
+```json
+{
+  "status": "fail DEPRECIATED",
+  "statusCode": "Status Code",
+  "errorMessage": "Error Message"
+}
+```
+|Status Code|Error|
+|-|-|
+|1|Server error|
+
 
 ## /[id]
 ### GET
@@ -60,10 +74,24 @@ Get the info for the song with a specified id
 Return:
 ```json
 {
-  "status": "success/fail"
+  "status": "success DEPRECIATED",
+  "statusCode": 0,
   "data": { "song": "SONG_OBJECT" }
 }
 ```
+Error:
+```json
+{
+  "status": "fail DEPRECIATED",
+  "statusCode": "Status Code",
+  "errorMessage": "Error Message"
+}
+```
+|Status Code|Error|
+|-|-|
+|1|Server error|
+|2|Invalid request|
+
 
 ## /[id]/stream
 ### GET
@@ -82,9 +110,24 @@ Update the like field of a song with a specified id
 Return:
 ```json
 {
-  "status": "success/fail"
+  "status": "success DEPRECIATED",
+  "statusCode": "Status Code"
 }
 ```
+
+Error:
+```json
+{
+  "status": "fail DEPRECIATED",
+  "statusCode": "Status Code",
+  "errorMessage": "Error Message"
+}
+```
+|Status Code|Error|
+|-|-|
+|1|Server error|
+|2|Invalid request|
+
 
 # /image
 
@@ -96,10 +139,24 @@ Get the list of all images info
 Return:
 ```json
 {
-  "status": "success/fail"
+  "status": "success DEPRECIATED",
+  "statusCode": 0,
   "data": { "images" : [ "IMAGE_OBJECT" ]  }
 }
 ```
+
+Error:
+```json
+{
+  "status": "fail DEPRECIATED",
+  "statusCode": "Status Code",
+  "errorMessage": "Error Message"
+}
+```
+|Status Code|Error|
+|-|-|
+|1|Server error|
+
 
 ## /[id]
 ### GET
@@ -109,10 +166,25 @@ Get the info for the image with a specified id
 Return:
 ```json
 {
-  "status": "success/fail"
+  "status": "success DEPRECIATED",
+  "statusCode": 0
   "data": { "image": "IMAGE_OBJECT" }
 }
 ```
+
+Error:
+```json
+{
+  "status": "fail DEPRECIATED",
+  "statusCode": "Status Code",
+  "errorMessage": "Error Message"
+}
+```
+|Status Code|Error|
+|-|-|
+|1|Server error|
+|2|Invalid request|
+
 
 ## /[id]/file
 ### GET
@@ -129,10 +201,24 @@ Get the list of all artists info
 Return:
 ```json
 {
-  "status": "success/fail"
+  "status": "success DEPRECIATED",
+  "statusCode": 0
   "data": { "artists" : [ "ARTIST_OBJECT" ]  }
 }
 ```
+
+Error:
+```json
+{
+  "status": "fail DEPRECIATED",
+  "statusCode": "Status Code",
+  "errorMessage": "Error Message"
+}
+```
+|Status Code|Error|
+|-|-|
+|1|Server error|
+
 
 ## /[id]
 ### GET
@@ -142,10 +228,25 @@ Get the info for the artist with a specified id
 Return:
 ```json
 {
-  "status": "success/fail"
+  "status": "success DEPRECIATED",
+  "statusCode": 0,
   "data": { "artist": "ARTIST_OBJECT" }
 }
 ```
+
+Error:
+```json
+{
+  "status": "fail DEPRECIATED",
+  "statusCode": "Status Code",
+  "errorMessage": "Error Message"
+}
+```
+|Status Code|Error|
+|-|-|
+|1|Server error|
+|2|Invalid request|
+
 
 ## /[id]/songs
 ### GET
@@ -155,10 +256,25 @@ Get the list of all songs info for the artist with a specified id
 Return:
 ```json
 {
-  "status": "success/fail"
+  "status": "success DEPRECIATED",
+  "statusCode": 0,
   "data": { "songs": [ "SONG_OBJECT" ] }
 }
 ```
+
+Error:
+```json
+{
+  "status": "fail DEPRECIATED",
+  "statusCode": "Status Code",
+  "errorMessage": "Error Message"
+}
+```
+|Status Code|Error|
+|-|-|
+|1|Server error|
+|2|Invalid request|
+
 
 ## /[id]/albums
 ### GET
@@ -168,10 +284,25 @@ Get the list of all albums info for the artist with a specified id
 Return:
 ```json
 {
-  "status": "success/fail"
+  "status": "success DEPRECIATED",
+  "statusCode": 0
   "data": { "albums": [ "ALBUM_OBJECT" ] }
 }
 ```
+
+Error:
+```json
+{
+  "status": "fail DEPRECIATED",
+  "statusCode": "Status Code",
+  "errorMessage": "Error Message"
+}
+```
+|Status Code|Error|
+|-|-|
+|1|Server error|
+|2|Invalid request|
+
 
 # /album
 
@@ -183,10 +314,25 @@ Get the list of all albums info
 Return:
 ```json
 {
-  "status": "success/fail"
+  "status": "success DEPRECIATED",
+  "statusCode": 0
   "data": { "albums" : [ "ALBUM_OBJECT" ]  }
 }
 ```
+
+Error:
+```json
+{
+  "status": "fail DEPRECIATED",
+  "statusCode": "Status Code",
+  "errorMessage": "Error Message"
+}
+```
+|Status Code|Error|
+|-|-|
+|1|Server error|
+|2|Invalid request|
+
 
 ## /[id]
 ### GET
@@ -196,10 +342,25 @@ Get the info for the album with a specified id
 Return:
 ```json
 {
-  "status": "success/fail"
+  "status": "success DEPRECIATED",
+  "statusCode": 0
   "data": { "album": "ALBUM_OBJECT" }
 }
 ```
+
+Error:
+```json
+{
+  "status": "fail DEPRECIATED",
+  "statusCode": "Status Code",
+  "errorMessage": "Error Message"
+}
+```
+|Status Code|Error|
+|-|-|
+|1|Server error|
+|2|Invalid request|
+
 
 ## /[id]/songs
 ### GET
@@ -209,7 +370,21 @@ Get the list of all songs info for the album with a specified id
 Return:
 ```json
 {
-  "status": "success/fail"
+  "status": "success DEPRECIATED",
+  "statusCode": 0
   "data": { "songs": [ "SONG_OBJECT" ] }
 }
 ```
+
+Error:
+```json
+{
+  "status": "fail DEPRECIATED",
+  "statusCode": "Status Code",
+  "errorMessage": "Error Message"
+}
+```
+|Status Code|Error|
+|-|-|
+|1|Server error|
+|2|Invalid request|
