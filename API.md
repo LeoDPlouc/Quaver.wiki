@@ -191,6 +191,19 @@ Error:
 
 Get the file for the image with a specified id
 
+## /[id]/file/[size]
+### GET
+
+Get the file for the image with a specified id and with a specified size
+
+|Size|Max image size|
+|-|-|
+|veryLarge|2560|
+|large|1080|
+|medium|540|
+|small|220|
+|tiny|110|
+
 # /artist
 
 ## /
