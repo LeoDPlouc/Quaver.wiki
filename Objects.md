@@ -20,8 +20,7 @@
 
 ```json
 {
-   "id": "String",
-   "resolution": "String"
+   "id": "String"
 }
 ```
 
